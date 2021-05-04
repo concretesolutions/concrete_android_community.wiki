@@ -2,14 +2,14 @@ Olá, visite a nossa tabela de **Libs / ferramentas de análise estática de có
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358274592793&cot=14
 
-**Libs de monitoramento de erros** no Miro:
+**Libs de monitoramento de erros**:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275445515&cot=14
 
-**Libs de carregamento de imagens** no Miro:
+**Libs de carregamento de imagens**:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275982825&cot=14
 
-**Libs / ferramentas de revisão de código (code review)**
+**Libs / ferramentas de revisão de código (code review):**
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276202732&cot=14
