@@ -13,3 +13,7 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275982825&cot=14
 **Libs / ferramentas de revisão de código (code review):**
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276202732&cot=14
+
+**Libs / Injeção de dependência**
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276534892&cot=14
