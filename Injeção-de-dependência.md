@@ -1,1 +1,0 @@
-https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276534892&cot=14
