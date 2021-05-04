@@ -5,3 +5,7 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358273762811&cot=14
 Olá, visite a nossa tabela de **Libs / ferramentas de análise estática de código** no Miro:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358274592793&cot=14
+
+Olá, visite a nossa tabela de **Libs de monitoramento de erros** no Miro:
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275445515&cot=14
