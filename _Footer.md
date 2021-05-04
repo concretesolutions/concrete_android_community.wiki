@@ -9,3 +9,7 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358274592793&cot=14
 Olá, visite a nossa tabela de **Libs de monitoramento de erros** no Miro:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275445515&cot=14
+
+Olá, visite a nossa tabela de **Libs de carregamento de imagens** no Miro:
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275982825&cot=14
