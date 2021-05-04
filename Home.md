@@ -1,1 +1,1 @@
-Welcome to the android-docs-reference wiki!
+Bem vindo a nossa wiki
