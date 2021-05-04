@@ -13,3 +13,7 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275445515&cot=14
 Olá, visite a nossa tabela de **Libs de carregamento de imagens** no Miro:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275982825&cot=14
+
+Olá, visite a nossa tabela de **Criação de projeto template** no Miro:
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276002498&cot=14
