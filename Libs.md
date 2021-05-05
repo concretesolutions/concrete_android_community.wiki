@@ -17,3 +17,7 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276202732&cot=14
 **Libs / Injeção de dependência**
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276534892&cot=14
+
+**Libs / obfuscação**
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358338036988&cot=14
