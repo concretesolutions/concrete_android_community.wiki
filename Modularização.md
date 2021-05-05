@@ -1,5 +1,5 @@
 
-Olá, visite a nossa tabela de **formas de Modularização** no Miro:
+Olá, visite a nossa tabela de **tipos de Modularização** no Miro:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358273762811&cot=14
 
