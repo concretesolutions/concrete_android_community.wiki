@@ -17,6 +17,6 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276002536&cot=14
 
 
 
-E dê uma no Flowchart do link abaixo para saber **quando usar módulo feature e módulo library**:
+E dê uma olhada rápida no Flowchart do link abaixo para saber **quando usar módulo feature e módulo library**:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276535019&cot=14
