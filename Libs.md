@@ -3,22 +3,26 @@ Olá, visite a nossa tabela de **Libs / ferramentas de análise estática de có
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358274592793&cot=14
 
 
-**Libs de monitoramento de erros**:
+
+Que tal conferir nossa tabela de **Libs de monitoramento de erros**? use o link abaixo:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275445515&cot=14
 
 
-**Libs de carregamento de imagens**:
+
+Se você procura uma tabela comparativa de **Libs de carregamento de imagens** ela está aqui:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275982825&cot=14
 
 
-**Libs / ferramentas de revisão de código (code review):**
+
+Tendo problemas em decidir quais **Libs / ferramentas de revisão de código (code review):** podem te ajudar? Já fizemos pra você:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276202732&cot=14
 
 
-**Libs / Injeção de dependência**
+
+Quais **Libs / Injeção de dependência** existem? Nossa tabela te ajuda a saber:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276534892&cot=14
 
@@ -28,7 +32,7 @@ Se você é novo no assunto de Ofuscação e Segurança de código, confere prim
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358402672916&cot=14
 
 
-**Libs / obfuscação**
+Para se aprofundar mais no assunto de  **Libs / ofuscação** não esquece de olhar essa tabela:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358338036988&cot=14
 
