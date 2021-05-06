@@ -4,9 +4,11 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358274592793&cot=14
 
 
 
+
 Que tal conferir nossa tabela de **Libs de monitoramento de erros**? use o link abaixo:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275445515&cot=14
+
 
 
 
@@ -27,9 +29,11 @@ Quais **Libs / Injeção de dependência** existem? Nossa tabela te ajuda a sabe
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276534892&cot=14
 
 
+
 Se você é novo no assunto de Ofuscação e Segurança de código, confere primeiro nossa tabela de **ProGuard vs DexGuard**:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358402672916&cot=14
+
 
 
 Para se aprofundar mais no assunto de  **Libs / ofuscação** não esquece de olhar essa tabela:
