@@ -40,4 +40,7 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358402672916&cot=14
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358338036988&cot=14
 
+* Quer saber das alternativas de Libs / serialização, confere essa tabela então:
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358459266259&cot=14
 
