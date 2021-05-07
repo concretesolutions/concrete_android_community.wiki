@@ -1,4 +1,4 @@
-* Olá, visite a nossa tabela de **Libs / ferramentas de análise estática de código** no Miro:
+* Olá, visite a nossa tabela de **Libs de ferramentas de análise estática de código** no Miro:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358274592793&cot=14
 
@@ -18,13 +18,13 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275982825&cot=14
 
 
 
-* Tendo problemas em decidir quais **Libs / ferramentas de revisão de código (code review):** podem te ajudar? Já fizemos pra você:
+* Tendo problemas em decidir quais **Libs de ferramentas de revisão de código (code review):** podem te ajudar? Já fizemos pra você:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276202732&cot=14
 
 
 
-* Quais **Libs / Injeção de dependência** existem? Nossa tabela te ajuda a saber:
+* Quais **Libs de Injeção de dependência** existem? Nossa tabela te ajuda a saber:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276534892&cot=14
 
@@ -36,7 +36,7 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358402672916&cot=14
 
 
 
-* Para se aprofundar mais no assunto de  **Libs / ofuscação** não esquece de olhar essa tabela:
+* Para se aprofundar mais no assunto de  **Libs de ofuscação** não esquece de olhar essa tabela:
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358338036988&cot=14
 
