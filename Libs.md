@@ -29,3 +29,13 @@ https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358276202732&cot=14
 
 https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358459266259&cot=14
 
+
+* Contribua com mais critérios/colunas na nossa tabela de **libs de Ferramentas de Revisão de Código**: 
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358732766928&cot=14
+
+
+* Contribua com mais critérios/colunas na nossa tabela de libs de **Monitoramento de Erros**: 
+
+https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358275690842&cot=14
+
