@@ -1,3 +1,3 @@
 Olá, visite a nossa tabela de **organização de pacotes** no Miro:
 
-https://miro.com/app/board/o9J_lGQOjww=/?moveToWidget=3074457358272525474&cot=14
+https://miro.com/app/board/o9J_l9mpRWE=/?moveToWidget=3074457360493658465&cot=14
